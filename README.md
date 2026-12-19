@@ -2,79 +2,98 @@
 
 | I want to… | What I need |
 | --- | --- |
-| [Copy or save a demo sample](https://kimgranlund.github.io/element-capture/#demo) | Just a browser. No installation needed. |
-| [Try the sample in Figma](#try-the-sample-in-figma) | The Figma plugin only |
-| [Open a capture file](#open-a-capture-file) | The Figma plugin and a v1 JSON file |
-| [Turn a webpage into editable layers](#copy-an-element-from-chrome) | The Chrome extension and the Figma plugin |
-| [Take a screenshot](#take-a-screenshot) | The Chrome extension only |
-| [Save an SVG](#save-an-svg) | The Chrome extension only |
+| [Try the demo](https://kimgranlund.github.io/element-capture/#demo) | A browser. No installation needed. |
+| [Try the sample in Figma](#try-the-sample-in-figma) | The Figma plugin |
+| [Open a capture file](#open-a-capture-file) | The Figma plugin and an Element Capture v1 JSON file |
+| [Turn a web element into editable layers](#copy-an-element-from-chrome) | The Chrome extension and the Figma plugin |
+| [Take a screenshot](#take-a-screenshot) | The Chrome extension |
+| [Save an SVG](#save-an-svg) | The Chrome extension |
 
-**Element Capture** runs in Chrome 148 or later. **Element Capture Importer** runs in Figma Design. Both store listings are coming soon.
+**Element Capture** runs in Chrome 148 or later. **Element Capture Importer** runs in Figma Design. The store listings aren’t live yet. [Try the demo](https://kimgranlund.github.io/element-capture/#demo) in your browser.
 
-[See what stays editable](#what-stays-editable) · [Troubleshooting](#troubleshooting) · [Get help on GitHub](#get-help-on-github)
+[See what stays editable](#what-stays-editable) · [Troubleshoot a capture](#troubleshooting) · [Get help on GitHub](#get-help-on-github)
 
 ## Try the sample in Figma
 
-1. Open a blank Figma Design file and run **Element Capture Importer**. Choose **Try sample** or [download the revenue card](https://kimgranlund.github.io/element-capture/revenue-card.json) and choose **Open JSON**.
-2. Choose **Fit** to see the whole card. Open **Layers** to inspect its structure.
-3. In **Parts**, uncheck **Revenue chart**. The button changes from **Create 10 layers** to **Create 9 layers**.
-4. Choose **Create 9 layers**. Select the amount on the canvas and edit the text. To remove the import, undo any edits first, then undo once more.
+1. Open a blank Figma Design file and run **Element Capture Importer**.
+2. Choose **Try sample**. The whole revenue card opens in **Fit**. Nothing appears on your canvas yet.
+3. Open **Layers** to see how the card is built. In **Parts**, uncheck **Revenue chart**. The button changes from **Create 10 layers** to **Create 9 layers**.
+4. Choose **Create 9 layers**. On the canvas, select **$48,260** and type a new amount.
+
+To remove the sample, undo your edits first. Undo once more to remove the imported layers.
 
 ## Open a capture file
 
-If someone sent you an Element Capture v1 JSON file, you can skip Chrome.
+You only need the Figma plugin. Use your own capture or [download the revenue card](https://kimgranlund.github.io/element-capture/revenue-card.json).
 
-1. Run **Element Capture Importer** in a Figma Design file. Choose **Open JSON** and select the file. If you have the JSON on your clipboard, paste it into the plugin’s **JSON field**. The preview opens automatically.
-2. Inspect **Layers**, select what to keep in **Parts** and read **Checks** for conversion notes.
-3. Choose **Create** with the displayed layer count. Check the result for font substitutions.
+1. Run **Element Capture Importer** in a Figma Design file.
+2. Choose **Open JSON…** and select the file, or paste a copied capture into **Paste capture JSON**.
+3. The preview opens at **100%**. Choose **Fit** to see the whole capture.
+4. Open **Parts** to choose what to keep. Read **Checks** for warnings.
+5. Choose **Create** to add the layers. For editable SVGs, the button reads **Create layers** without a count.
 
 ## What stays editable
 
-On the revenue card, you can change the dollar amount as text. The chart is one image. You can resize it or leave it out, but its data points stay together.
+Change **$48,260** on the sample card like any other text. The chart is one image. Resize it or leave it out in **Parts**. Its data points stay together.
 
-Simple rows and columns can become Auto Layout frames. Expand a frame marked **Editable SVG** to edit its shapes. Photos and canvases stay as pixels. Complex layouts, effects and fonts can look different. Review **Checks** before creating layers.
+- **Text.** Edit words and numbers in Figma. If line breaks change, check **Font changes** in the import report.
+- **Layout.** Simple rows and columns can become Auto Layout frames. Their contents may move when you leave out a part.
+- **SVG shapes.** Look for **Editable SVG** in the importer’s **Layers** tab. After import, expand the frame in Figma to edit its shapes.
+- **Images.** Photos and artwork drawn on a web canvas come in as pixels. A frame with a **PNG background** can still contain editable text.
+
+Open **Checks** before importing to see image fills and warnings about missing details.
 
 ## Copy an element from Chrome
 
-**Before you capture**, check that you have permission to copy the content. An element can extend offscreen. Screenshots include anything covering the selection. Hide sensitive overlays, check clipboard history and sync settings, and confirm who can see the destination file. Read the [privacy policy](privacy.md).
+Check that you have permission to copy the content. A selected element can include text and images offscreen.
 
-1. Open a regular webpage. Click **Element Capture** in Chrome’s extensions menu or press **Alt + Shift + E** (**Option + Shift + E** on Mac).
-2. Click the card or button you want. If you picked its label, press ↑ to select the parent. Press ↓ for a child or ← and → for siblings. Esc clears the selection or closes the picker.
+1. Open a webpage in Chrome. Choose **Element Capture** from the extensions menu or press **Alt + Shift + E** (**Option + Shift + E** on Mac).
+2. Click a card or button. If you selected its label, press ↑ to select the whole element.
 3. Set **Format** to **Figma** and choose **Copy for Figma**.
-4. In a Figma Design file, run **Element Capture Importer**. Paste into the plugin’s **JSON field**. Review **Layers**, choose **Parts**, read **Checks** and choose **Create** with the layer count.
+4. Open a Figma Design file and run **Element Capture Importer**. Paste into the field marked **Paste capture JSON**.
+5. Choose what to keep in **Parts**, review **Checks** and choose **Create** to add the layers.
 
-**Picker in the way?** Drag its header to move it. Choose **Minimize** to use the page, open the menu you need, then choose **Restore Element Capture** on the blue header.
+**Adjust the selection.** Press ↑ for the parent, ↓ for a child or ← and → for siblings. Esc clears the selection or closes the picker.
+
+**Picker in the way?** Drag its header to move it. Choose **Minimize** to use the page, then **Restore Element Capture** to resume.
+
+**Check before sharing.** Check your clipboard history, sync settings and who can see the destination file. Read the [privacy policy](privacy.md).
 
 ## Capture an embedded page
 
-Select the embedded frame itself in the picker and choose **Figma**. Check the site shown before granting access.
+Select the embedded frame itself and set **Format** to **Figma**. If the picker asks for access, check the site it names.
 
-- For editable layers, choose **Allow access & copy** and approve the site in Chrome. Choose **Remember access for this site** before copying only if you want to keep that permission.
-- If you decline or Chrome blocks access, **Copy as image** puts the visible area into a single image inside the capture. It needs no extra site access.
+- **For editable layers**, check **Remember access for this site** only if you want to keep the permission. Choose **Allow access & copy** and approve the request in Chrome.
+- **For one image**, hide anything sensitive covering the frame. Choose **Copy as image** to capture the visible area without granting extra access.
 
-Paste either result into the importer’s **JSON field**. For an image you can paste straight onto the canvas, [take a screenshot](#take-a-screenshot).
+Both options copy JSON. Paste it into **Element Capture Importer**. To paste an image directly onto the canvas, [take a screenshot](#take-a-screenshot).
 
 ## Take a screenshot
 
-1. Open **Element Capture** in Chrome. Click an element and choose **PNG**, or drag a rectangle to capture a region. Only visible pixels are included.
+A PNG includes only what’s visible, including anything covering your selection. Hide sensitive content first.
+
+1. Open **Element Capture** in Chrome. Click an element and choose **PNG**, or drag a rectangle to select a region.
 2. Drag inside the region to move it or drag a corner to resize it. Scrolling clears the region.
-3. Choose **Capture PNG** and check the frozen preview. Choose **Copy PNG** to paste directly onto the Figma canvas, or **Save PNG** to keep a file.
+3. Choose **Capture PNG** and check the preview.
+4. Choose **Copy PNG** and paste directly onto the canvas, or choose **Save PNG** to keep a file.
 
 ## Save an SVG
 
-Open **Element Capture** in Chrome, select an element and choose **SVG**. Choose **Copy SVG** for markup or use the **Save SVG** download button for a file. Supported shapes stay vector. Photos and canvases can be embedded as pixels.
+Select an element in Chrome with **Element Capture** and choose **SVG**. Use **Copy SVG** for the code or **Save SVG** for a file.
+
+Supported shapes stay editable as vectors. Photos and canvas artwork stay as pixels.
 
 ## Troubleshooting
 
-- **The picker won’t open.** Try a regular webpage. Chrome restricts some pages, including the Web Store. If the shortcut conflicts, use the extension icon.
-- **The clipboard is blocked.** Keep **Figma** selected and use the **Save JSON** download button. In the importer, choose **Open JSON** to keep the editable layers.
-- **The importer rejects the file or version.** Check that it’s an Element Capture v1 export. SVG and unrelated JSON files won’t open. Ask the sender to select the original element and export a fresh v1 JSON file.
-- **I got one image.** PNG and **Copy as image** flatten the selection. To recover editable layers, return to the original page and [copy the element for Figma](#copy-an-element-from-chrome). For an [embedded page](#capture-an-embedded-page), you’ll need site access.
-- **A photo or icon is missing.** Bring it fully into view and hide sensitive overlays. Select its container, choose **Figma**, check **Use screen for missing images** and copy again.
-- **The capture is too large.** The importer accepts up to 8 MiB, 500 captured layers and 32 levels per file. Select smaller elements and export them separately.
+- **The picker won’t open.** Try a regular webpage. Chrome restricts some pages, including the Chrome Web Store. If the shortcut conflicts, use the extension icon.
+- **I can’t copy.** Use the download button. For layers, choose **Save JSON**, then **Open JSON…** in the importer. For a screenshot or SVG, choose **Save PNG** or **Save SVG**.
+- **The importer won’t open my file.** Check that it’s an Element Capture v1 JSON file. If you received an SVG or another kind of JSON, ask the sender to capture the original element again and choose **Save JSON**.
+- **I got one image.** PNG and **Copy as image** combine the selection into one image. To get editable layers, [copy the original element for Figma](#copy-an-element-from-chrome). An [embedded page](#capture-an-embedded-page) may need site access.
+- **A photo or icon is missing.** Bring it fully into view and hide anything covering it. Select its container, choose **Figma**, check **Use screen for missing images** and copy again. This uses screen pixels for the missing artwork.
+- **The capture is too large.** Select smaller elements and export them separately. The limits are 8 MiB, 500 captured layers and 32 levels of nesting per file.
 
 ## Get help on GitHub
 
-[Search existing issues](https://github.com/kimgranlund/element-capture-support/issues), [report a bug](https://github.com/kimgranlund/element-capture-support/issues/new?template=bug.yml) or [ask a question](https://github.com/kimgranlund/element-capture-support/issues/new?template=question.yml). You need a GitHub account to post. We answer in the issue so others can find the solution.
+[Search existing issues](https://github.com/kimgranlund/element-capture-support/issues) first. You’ll need a GitHub account to [report a bug](https://github.com/kimgranlund/element-capture-support/issues/new?template=bug.yml) or [ask a question](https://github.com/kimgranlund/element-capture-support/issues/new?template=question.yml).
 
-**Reports are public.** Use the demo or another public example. Leave out private captures, page text, account details and sensitive screenshots.
+**Anyone can read your post.** Use the demo or another public example. Leave out private captures, page text, account details and sensitive screenshots.
