@@ -1,0 +1,39 @@
+# Element Capture
+
+Use **Element Capture** in Chrome to copy a web element or save a visible region. Use **Element Capture Importer** in Figma Design to turn a capture into editable layers. You can try the importer on its own.
+
+[Try the browser demo](https://kimgranlund.github.io/element-capture/#demo) or [download the sample capture](https://kimgranlund.github.io/element-capture/revenue-card.json) to open with **Open JSON**.
+
+## Try the sample in Figma
+
+1. Open a blank design file and run **Element Capture Importer**. Choose **Try sample**, then **Fit** to see the whole revenue card.
+2. Open **Layers** to inspect the hierarchy. Open **Parts** and uncheck **Revenue chart** to keep just the header and figures. The button changes from **Create 10 layers** to **Create 9 layers**.
+3. Choose **Create** with the displayed layer count. Edit the amount or resize the frame. Undo once to remove the import.
+
+## Copy an element from Chrome
+
+1. In Chrome 148 or later, open a regular webpage and click **Element Capture** in the extensions menu. The default shortcut is **Alt + Shift + E** or **Option + Shift + E** on Mac.
+2. Select a card, button or other element. Use ↑ and ↓ for parent and child, or ← and → for siblings. Press Esc to clear the selection or close the picker.
+3. Choose **Figma** and **Copy for Figma**. In the importer, paste into the JSON field. You can also use the download button in Chrome and **Open JSON** in the importer.
+4. Review the preview, choose parts and read **Checks** before creating layers. The result reports any font substitutions.
+
+Use only content you have permission to copy. An element can include content outside the visible page. To capture an embedded page from another site, review the site in the picker before granting access. **Copy as image** captures only visible pixels and needs no extra site permission.
+
+## Save a drawing or screenshot
+
+- **SVG** preserves supported vector shapes. Photos and canvases may be embedded images.
+- **PNG** captures visible pixels, including overlays. Select an element or drag a region, choose **Capture PNG**, then copy or save it. You can paste a PNG directly onto the Figma canvas.
+- **JSON** saves the same structured capture used for Figma. The importer accepts Element Capture v1 files up to 8 MiB, 500 captured layers and 32 levels.
+
+## Troubleshooting
+
+- **The picker won't open.** Chrome restricts some pages, including the Web Store. Try a normal website. If the shortcut conflicts, use the extension icon.
+- **Paste created no editable layers.** Paste into the plugin's text field. For a PNG, recapture the original element with **Figma** selected.
+- **An image is missing.** Bring it fully into view. Hide sensitive overlays, check **Use screen for missing images** and copy again. Complex graphics and layouts may still differ.
+- **The capture is too large.** Select a smaller element in Chrome. Splitting the selection before export reduces the input size.
+
+## Get help
+
+[Search support issues](https://github.com/kimgranlund/element-capture-support/issues) or [report a problem](https://github.com/kimgranlund/element-capture-support/issues/new). Include the tool, version, expected result and steps to reproduce with a public example. Reports are public. Keep private captures, page text and account details out of reports.
+
+Read the [privacy policy](privacy.md) for details on local processing, site permissions and files you share.
