@@ -32,4 +32,4 @@ GitHub Pages hosts the Element Capture website. The demo uses sample artwork and
 
 ## Questions
 
-Ask a general question in the [support tracker](https://github.com/kimgranlund/element-capture-support/issues). For private questions, use the publisher contact on the store listing when available. Please leave private captures and confidential page details out of support requests.
+We handle support through [GitHub Issues](https://github.com/kimgranlund/element-capture-support/issues). Anyone can read posted questions and reports. Use a public example and leave out private captures, personal information and confidential page details.

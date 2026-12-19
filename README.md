@@ -4,6 +4,12 @@ Use **Element Capture** in Chrome to copy a web element or save a visible region
 
 [Try the browser demo](https://kimgranlund.github.io/element-capture/#demo) or [download the sample capture](https://kimgranlund.github.io/element-capture/revenue-card.json) to open with **Open JSON**.
 
+## Get help on GitHub
+
+[Search existing issues](https://github.com/kimgranlund/element-capture-support/issues), [report a bug](https://github.com/kimgranlund/element-capture-support/issues/new?template=bug.yml) or [ask a question](https://github.com/kimgranlund/element-capture-support/issues/new?template=question.yml). We answer in the issue so others can find the solution. You need a GitHub account to post.
+
+**Reports are public.** Use the demo or another public example. Leave out private captures, page text, account details and sensitive screenshots.
+
 ## Try the sample in Figma
 
 1. Open a blank design file and run **Element Capture Importer**. Choose **Try sample**, then **Fit** to see the whole revenue card.
@@ -31,9 +37,5 @@ Use only content you have permission to copy. An element can include content out
 - **Paste created no editable layers.** Paste into the plugin's text field. For a PNG, recapture the original element with **Figma** selected.
 - **An image is missing.** Bring it fully into view. Hide sensitive overlays, check **Use screen for missing images** and copy again. Complex graphics and layouts may still differ.
 - **The capture is too large.** Select a smaller element in Chrome. Splitting the selection before export reduces the input size.
-
-## Get help
-
-[Search support issues](https://github.com/kimgranlund/element-capture-support/issues) or [report a problem](https://github.com/kimgranlund/element-capture-support/issues/new). Include the tool, version, expected result and steps to reproduce with a public example. Reports are public. Keep private captures, page text and account details out of reports.
 
 Read the [privacy policy](privacy.md) for details on local processing, site permissions and files you share.

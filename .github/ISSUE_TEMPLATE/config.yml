@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the Element Capture guide
+    url: https://kimgranlund.github.io/element-capture/support.html
+    about: Find setup instructions, examples and troubleshooting tips.

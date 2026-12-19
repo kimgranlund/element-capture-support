@@ -1,0 +1,15 @@
+name: Ask a question
+description: Get help using the extension, importer or demo.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [guide](https://kimgranlund.github.io/element-capture/support.html) and [existing issues](https://github.com/kimgranlund/element-capture-support/issues) first.
+        **This question is public.** Leave out private captures, account details, sensitive screenshots and security vulnerabilities.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like help with?
+      description: Mention which tool you are using, what you want to do and where you got stuck.
+    validations:
+      required: true
