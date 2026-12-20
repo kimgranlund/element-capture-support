@@ -9,7 +9,7 @@
 | [Take a screenshot](#take-a-screenshot) | The Chrome extension |
 | [Save an SVG](#save-an-svg) | The Chrome extension |
 
-**Element Capture** runs in Chrome 148 or later. **Element Capture Importer** runs in Figma Design. The store listings aren’t live yet. [Try the demo](https://kimgranlund.github.io/element-capture/#demo) in your browser.
+[Get the Chrome extension ↗](https://chromewebstore.google.com/detail/element-capture/lbhdgnmeijgfphjhfmcngckpioijfhmm) for Chrome 148 or later. **Element Capture Importer** for Figma Design is coming to Figma Community. [Try the demo](https://kimgranlund.github.io/element-capture/#demo) in your browser.
 
 [See what stays editable](#what-stays-editable) · [Troubleshoot a capture](#troubleshooting) · [Get help on GitHub](#get-help-on-github)
 
