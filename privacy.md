@@ -18,7 +18,9 @@ When you open the picker, it uses pointer movements, clicks, scrolling and keybo
 
 ## Element Capture Importer for Figma
 
-The plugin reads the capture you paste, type or open from a JSON file to validate it and show a preview. When you create layers, it loads available fonts through Figma, checks the bounds of top-level layers on the current page to find space, and adds and selects the new layers. If you request a repair, it reads and adjusts the selected demo revenue card.
+The plugin reads the capture you paste, type or open from a JSON file to validate it and show a preview. When you create layers, it loads available fonts through Figma, checks the bounds of top-level layers on the current page to find space, and adds and selects the new layers.
+
+While the plugin is open, it checks the current selection to see whether it can offer **Repair layout**. For a matching revenue card, it checks layer names, layout, fonts and line breaks on your device. It changes the selected card only when you choose **Repair layout**.
 
 The plugin has no network access or persistent capture storage. Changes you make become part of your Figma file. Figma’s storage, version history, sync and sharing settings apply. People with access to the file may see imported content. Check file access before importing sensitive material. You can undo the import or delete the layers in Figma.
 
