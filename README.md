@@ -45,7 +45,7 @@ Open **Checks** before importing to see image fills and warnings about missing d
 
 ## Copy an element from Chrome
 
-Check that you have permission to copy the content. A selected element can include text and images offscreen.
+Check that you have permission to copy and reuse the content. A selected element can include text and images offscreen. See [Terms of use](https://kimgranlund.github.io/element-capture/terms.html).
 
 1. Open a webpage in Chrome. Choose **Element Capture** from the extensions menu or press **Alt + Shift + E** (**Option + Shift + E** on Mac).
 2. Click a card or button. If you selected its label, press ↑ to select the whole element.
