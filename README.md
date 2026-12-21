@@ -8,6 +8,7 @@
 | [Turn a web element into editable layers](#copy-an-element-from-chrome) | The Chrome extension and the Figma plugin |
 | [Take a screenshot](#take-a-screenshot) | The Chrome extension |
 | [Save an SVG](#save-an-svg) | The Chrome extension |
+| [Export HTML](#export-html) | The Chrome extension |
 
 [Get the Chrome extension ↗](https://chromewebstore.google.com/detail/element-capture/lbhdgnmeijgfphjhfmcngckpioijfhmm) for Chrome 148 or later. **Element Capture Importer** for Figma Design is coming to Figma Community. [Try the demo](https://kimgranlund.github.io/element-capture/#demo) in your browser.
 
@@ -82,6 +83,16 @@ A PNG includes only what’s visible, including anything covering your selection
 Select an element in Chrome with **Element Capture** and choose **SVG**. Use **Copy SVG** for the code or **Save SVG** for a file.
 
 Supported shapes stay editable as vectors. Photos and canvas artwork stay as pixels.
+
+## Export HTML
+
+To reuse a pricing card in a prototype, select the whole card in Chrome with **Element Capture**. You only need the Chrome extension. A region gives you a PNG.
+
+1. Choose **HTML** to keep styles inline on each element. Choose **HTML + CSS** to edit the styles together in a single style block. Its selectors apply only to the capture.
+2. Choose **Copy HTML** or **Copy HTML + CSS** and paste the code into your prototype. Keep the style block with the markup if you chose **HTML + CSS**.
+3. To open the card offline instead, choose **Save HTML** or **Save HTML + CSS**. Both save one `.html` file. Open it in a browser to preview it or in a code editor to change the price.
+
+The snapshot leaves out scripts and interactions. A checkout button keeps its appearance but won’t place an order. For editable Figma layers, choose **Copy for Figma**.
 
 ## Troubleshooting
 
