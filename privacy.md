@@ -1,8 +1,8 @@
 # Element Capture privacy policy
 
-Last updated December 19, 2026
+Last updated December 26, 2026
 
-This policy covers the Element Capture Chrome extension and the Element Capture Importer plugin for Figma Design. Both process captures on your device. Neither sends your captures or usage data to the developer, analytics services or advertisers. Neither sells user data.
+This policy covers the Element Capture website, Chrome extension and Element Capture Importer plugin for Figma Design. The extension and plugin process captures on your device. Neither sends your captures or usage data to the developer, analytics services or advertisers. Neither sells user data.
 
 ## Chrome extension
 
@@ -31,6 +31,14 @@ Element Capture uses information from Google APIs solely to provide the capture 
 ## Website and support
 
 GitHub Pages hosts the Element Capture website. The demo uses sample artwork and runs in your browser. It does not upload your selections. [GitHub logs visitor IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Posts in the GitHub issue tracker are public. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
+
+## Optional website analytics
+
+The website loads Google Analytics only if you choose **Allow**. Choose **Decline** to use the whole site without analytics. We save your choice in local storage in this browser. To remember an opt-in, we also require a matching preference cookie scoped to this site. It expires after at most one year. If either record is missing, analytics stay off until you allow them again. Open **Analytics settings** in the footer to change it. Withdrawing consent stops collection, clears this site’s analytics cookies and normally reloads the page. If your browser blocks changes to both cookies and local storage, your previous opt-in could return on your next visit. In that case, clear site data before reopening the site. Clearing site data does not erase data already sent.
+
+With your permission, Google receives the page address without query parameters or fragments, browser and device information, cookie identifiers and interactions such as starting or completing the demo, watching the video, opening the guide, downloading the sample or following a store link. Google processes your IP address to estimate your general location. We use these reports to improve the website. We disable Google signals and advertising personalization. We never send selections, clipboard contents or capture files to Analytics.
+
+Analytics runs only on the public website. Your choice does not enable tracking in the extension or Figma plugin. Read [how Google uses information from sites](https://policies.google.com/technologies/partner-sites).
 
 ## Questions
 
