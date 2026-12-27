@@ -1,5 +1,7 @@
 # Element Capture
 
+[Read the Element Capture guide online](https://kimgranlund.github.io/element-capture/support.html)
+
 | I want to… | What I need |
 | --- | --- |
 | [Try the demo](https://kimgranlund.github.io/element-capture/#demo) | A browser. No installation needed. |
