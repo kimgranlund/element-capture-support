@@ -1,6 +1,6 @@
 # Element Capture
 
-Copy a web element from Chrome as HTML, SVG or PNG. [Read the Element Capture guide online](https://kimgranlund.github.io/element-capture/support.html) for step-by-step examples and downloads.
+Copy a web element from Chrome. Reuse it as HTML, SVG, PNG or JSON. Figma import is coming to Figma Community. [Read the Element Capture guide online](https://kimgranlund.github.io/element-capture/support.html) for step-by-step examples and downloads.
 
 ## Try it
 
